@@ -1,0 +1,10 @@
+{
+  "id": "mobile-toolbar-fix",
+  "name": "Mobile Toolbar Fix",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Restore and compact Obsidian's multi-row mobile toolbar after the 1.16 Native Interface update. Syncs legacy and new command keys and hides the space-wasting toggle-keyboard button.",
+  "author": "silidev",
+  "authorUrl": "https://silidev.github.io/",
+  "isDesktopOnly": false
+}

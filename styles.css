@@ -1,0 +1,28 @@
+/* Mobile Toolbar Fix — scoped via body classes so desktop and disabled options stay untouched. */
+
+body.mtf-hide-toggle-keyboard .mobile-toolbar-floating-options,
+body.mtf-hide-toggle-keyboard .mobile-toolbar-floating-button,
+body.mtf-hide-toggle-keyboard .mobile-toolbar button[aria-label="Toggle keyboard"],
+body.mtf-hide-toggle-keyboard .mobile-toolbar-options-container > button:last-child:not(.mobile-toolbar-option) {
+  display: none !important;
+}
+
+body.mtf-compact-grid.is-mobile .mobile-toolbar-options-container,
+body.mtf-compact-grid.is-mobile .mobile-toolbar-options-list-container,
+body.mtf-compact-grid.is-mobile .mobile-toolbar-options-list {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  gap: 0 !important;
+}
+
+body.mtf-compact-grid.is-mobile .mobile-toolbar-option {
+  flex: 0 0 var(--mtf-icon-width, 10%) !important;
+  width: var(--mtf-icon-width, 10%) !important;
+  min-width: 0 !important;
+  max-width: var(--mtf-icon-width, 10%) !important;
+  padding: var(--mtf-icon-padding, 0px) !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
