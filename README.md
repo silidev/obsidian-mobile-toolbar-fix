@@ -6,8 +6,8 @@ I built **Mobile Toolbar Fix** to restore my 3-row, 30-command mobile toolbar on
 
 ## Tested Setting
 
-- **Obsidian Mobile:** v1.16.2 on Android (Samsung Galaxy S24+, One UI)
-- **Paired plugin:** [Commander](https://github.com/phibr0/obsidian-commander) (`cmdr`) v0.7.0 with `advancedToolbar.rowCount: 3`
+- **Underlying fix & CSS snippet verified on:** Obsidian Mobile v1.16.2 on Android (Samsung Galaxy S24+, One UI) with [Commander](https://github.com/phibr0/obsidian-commander) (`cmdr`) v0.7.0 (`advancedToolbar.rowCount: 3`)
+- **Plugin wrapper:** Built with strict TypeScript and unit-tested (`5/5` logic tests), but **not yet tested directly inside Obsidian** — feedback and bug reports are welcome.
 - **Desktop:** Safe to keep enabled on desktop (compact CSS only applies on `.is-mobile`)
 
 ## What It Does
