@@ -26,7 +26,7 @@ Add Mobile Toolbar Fix
 
 ```markdown
 - [x] I am adding a new plugin.
-- [x] I have tested this plugin on mobile (Obsidian 1.16.2 on Android, Samsung Galaxy S24+).
+- [ ] I have tested this plugin on mobile (the underlying `app.json` fix and CSS rules were verified on Obsidian 1.16.2 / Android S24+ with Commander v0.7.0; the packaged plugin wrapper has not yet been loaded on a device).
 - [x] The repository contains `README.md`, `LICENSE`, `manifest.json`, and `versions.json`.
 - [x] The latest GitHub release (`1.0.0`) includes `main.js`, `manifest.json`, and `styles.css`.
 - [x] The plugin does not contain telemetry, obfuscated code, or network requests.
